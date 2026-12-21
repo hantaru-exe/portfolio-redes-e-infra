@@ -49,9 +49,12 @@ MAC do Kali utilizado no envenenamento: `08:00:27:aa:bb:cc`
 2. **Interceptação HTTP**: ao acessar `http://192.168.100.104` no Windows, o Bettercap exibiu em texto claro:
    - `GET 192.168.100.104/`
    - `200 OK` e também `404 Not Found` para `/favicon.ico`
+   <img width="1234" height="420" alt="sniff_return" src="https://github.com/user-attachments/assets/de749ffd-a2c0-4cb7-8bf5-a462a1a463d5" />
+
 3. **Interceptação FTP**: ao conectar via FTP no Metasploitable, o Bettercap capturou a autenticação em texto claro:
    - `USER msfadmin`
    - `PASS msfadmin`
+   <img width="975" height="67" alt="ftp_return" src="https://github.com/user-attachments/assets/dc7af903-989f-4968-b5e8-9867bd0a9254" />
 
 ## Análise de Segurança
 - O ARP não possui autenticação nativa; um host na mesma rede pode responder informando que seu MAC corresponde a outro IP.
